@@ -1,0 +1,312 @@
+# Official Khmer (NiDA Standard) Physical Keyboard Character Map
+# Used as an overlay layout for Bluetooth & USB keyboards on Android / HarmonyOS.
+
+type OVERLAY
+
+key GRAVE {
+    label:                              '\u00ab'
+    base:                               '\u00ab'
+    shift:                              '\u00bb'
+    ralt:                               '~'
+}
+
+key 1 {
+    label:                              '\u17e1'
+    base:                               '\u17e1'
+    shift:                              '!'
+    ralt:                               '1'
+}
+
+key 2 {
+    label:                              '\u17e2'
+    base:                               '\u17e2'
+    shift:                              '\u17d7'
+    ralt:                               '2'
+}
+
+key 3 {
+    label:                              '\u17e3'
+    base:                               '\u17e3'
+    shift:                              '"'
+    ralt:                               '3'
+}
+
+key 4 {
+    label:                              '\u17e4'
+    base:                               '\u17e4'
+    shift:                              '\u17db'
+    ralt:                               '4'
+}
+
+key 5 {
+    label:                              '\u17e5'
+    base:                               '\u17e5'
+    shift:                              '%'
+    ralt:                               '5'
+}
+
+key 6 {
+    label:                              '\u17e6'
+    base:                               '\u17e6'
+    shift:                              '\u17cd'
+    ralt:                               '\u17d9'
+}
+
+key 7 {
+    label:                              '\u17e7'
+    base:                               '\u17e7'
+    shift:                              '\u17d0'
+    ralt:                               '\u17da'
+}
+
+key 8 {
+    label:                              '\u17e8'
+    base:                               '\u17e8'
+    shift:                              '\u17cf'
+    ralt:                               '8'
+}
+
+key 9 {
+    label:                              '\u17e9'
+    base:                               '\u17e9'
+    shift:                              '('
+    ralt:                               '9'
+}
+
+key 0 {
+    label:                              '\u17e0'
+    base:                               '\u17e0'
+    shift:                              ')'
+    ralt:                               '0'
+}
+
+key MINUS {
+    label:                              '\u17a5'
+    base:                               '\u17a5'
+    shift:                              '\u17cc'
+    ralt:                               '\u00d7'
+}
+
+key EQUALS {
+    label:                              '\u17b2'
+    base:                               '\u17b2'
+    shift:                              '='
+    ralt:                               '\u17ce'
+}
+
+key Q {
+    label:                              '\u1786'
+    base:                               '\u1786'
+    shift:                              '\u1788'
+}
+
+key W {
+    label:                              '\u17b9'
+    base:                               '\u17b9'
+    shift:                              '\u17ba'
+}
+
+key E {
+    label:                              '\u17c1'
+    base:                               '\u17c1'
+    shift:                              '\u17c2'
+    ralt:                               '\u17af'
+}
+
+key R {
+    label:                              '\u179a'
+    base:                               '\u179a'
+    shift:                              '\u17ac'
+    ralt:                               '\u17ab'
+}
+
+key T {
+    label:                              '\u178f'
+    base:                               '\u178f'
+    shift:                              '\u1791'
+}
+
+key Y {
+    label:                              '\u1799'
+    base:                               '\u1799'
+    shift:                              '\u17bd'
+}
+
+key U {
+    label:                              '\u17bb'
+    base:                               '\u17bb'
+    shift:                              '\u17bc'
+}
+
+key I {
+    label:                              '\u17b7'
+    base:                               '\u17b7'
+    shift:                              '\u17b8'
+    ralt:                               '\u17a6'
+}
+
+key O {
+    label:                              '\u17c4'
+    base:                               '\u17c4'
+    shift:                              '\u17c5'
+    ralt:                               '\u17b1'
+}
+
+key P {
+    label:                              '\u1795'
+    base:                               '\u1795'
+    shift:                              '\u1797'
+    ralt:                               '\u17b0'
+}
+
+key LEFT_BRACKET {
+    label:                              '\u17c0'
+    base:                               '\u17c0'
+    shift:                              '\u17bf'
+    ralt:                               '\u17a9'
+}
+
+key RIGHT_BRACKET {
+    label:                              '\u17aa'
+    base:                               '\u17aa'
+    shift:                              '\u17a7'
+    ralt:                               '\u17b3'
+}
+
+key BACKSLASH {
+    label:                              '\u17ae'
+    base:                               '\u17ae'
+    shift:                              '\u17ad'
+    ralt:                               '\\'
+}
+
+key A {
+    label:                              '\u17b6'
+    base:                               '\u17b6'
+    shift:                              '\u17b6'
+}
+
+key S {
+    label:                              '\u179f'
+    base:                               '\u179f'
+    shift:                              '\u17c3'
+}
+
+key D {
+    label:                              '\u178a'
+    base:                               '\u178a'
+    shift:                              '\u178c'
+}
+
+key F {
+    label:                              '\u1790'
+    base:                               '\u1790'
+    shift:                              '\u1792'
+}
+
+key G {
+    label:                              '\u1784'
+    base:                               '\u1784'
+    shift:                              '\u17a2'
+}
+
+key H {
+    label:                              '\u17a0'
+    base:                               '\u17a0'
+    shift:                              '\u17c7'
+}
+
+key J {
+    label:                              '\u17d2'
+    base:                               '\u17d2'
+    shift:                              '\u1789'
+}
+
+key K {
+    label:                              '\u1780'
+    base:                               '\u1780'
+    shift:                              '\u1782'
+}
+
+key L {
+    label:                              '\u179b'
+    base:                               '\u179b'
+    shift:                              '\u17a1'
+}
+
+key SEMICOLON {
+    label:                              '\u17be'
+    base:                               '\u17be'
+    shift:                              '\u17c4'
+    ralt:                               '\u17d6'
+}
+
+key APOSTROPHE {
+    label:                              '\u17cb'
+    base:                               '\u17cb'
+    shift:                              '\u17c9'
+    ralt:                               '\u17c8'
+}
+
+key Z {
+    label:                              '\u178b'
+    base:                               '\u178b'
+    shift:                              '\u178d'
+}
+
+key X {
+    label:                              '\u1781'
+    base:                               '\u1781'
+    shift:                              '\u1783'
+}
+
+key C {
+    label:                              '\u1785'
+    base:                               '\u1785'
+    shift:                              '\u1787'
+}
+
+key V {
+    label:                              '\u179c'
+    base:                               '\u179c'
+    shift:                              '\u17c1'
+}
+
+key B {
+    label:                              '\u1794'
+    base:                               '\u1794'
+    shift:                              '\u1796'
+}
+
+key N {
+    label:                              '\u1793'
+    base:                               '\u1793'
+    shift:                              '\u178e'
+}
+
+key M {
+    label:                              '\u1798'
+    base:                               '\u1798'
+    shift:                              '\u17c6'
+}
+
+key COMMA {
+    label:                              '\u17bb'
+    base:                               '\u17bb'
+    shift:                              '\u17bb'
+    ralt:                               ','
+}
+
+key PERIOD {
+    label:                              '\u17d4'
+    base:                               '\u17d4'
+    shift:                              '\u17d5'
+    ralt:                               '.'
+}
+
+key SLASH {
+    label:                              '\u17ca'
+    base:                               '\u17ca'
+    shift:                              '?'
+    ralt:                               '/'
+}

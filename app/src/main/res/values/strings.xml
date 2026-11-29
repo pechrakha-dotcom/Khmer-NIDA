@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Khmer NIDA</string>
+    <string name="ime_service_label">Khmer NIDA (Bluetooth)</string>
+    <string name="subtype_khmer_nida">Khmer (NiDA)</string>
+    <string name="subtype_english_us">English (US)</string>
+    <string name="keyboard_layout_khmer_nida_label">Khmer (NiDA Standard)</string>
+    <string name="keyboard_layouts_receiver_label">Khmer NIDA Physical Layouts</string>
+    <string name="hero_banner_content_description">Huawei MatePad tablet with Bluetooth keyboard displaying Khmer NIDA layout</string>
+</resources>

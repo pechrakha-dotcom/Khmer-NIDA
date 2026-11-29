@@ -1,0 +1,6 @@
+{
+  "name": "Khmer NIDA",
+  "description": "Khmer Unicode NIDA keyboard with full Bluetooth & physical keyboard support tailored for Huawei MatePad 11.5\"S (China version / HarmonyOS) and Android tablets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
